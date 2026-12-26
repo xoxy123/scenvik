@@ -1,0 +1,19 @@
+@font-face{font-family:DM;src:url(./type/sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:#f6f6f3;color:#181a18;font:14px/1.5 DM,system-ui,sans-serif;letter-spacing:-.012em}
+main{width:min(415px,92%);padding:36px 0 9vh}
+.brand{display:flex;justify-content:center;align-items:center;font-weight:570;font-size:29px;gap:9px;letter-spacing:-.07em;margin-bottom:28px}
+.brand svg{width:36px;color:#184f3e}
+form{padding:clamp(24px,6vw,34px);border:1px solid #e1e3dd;border-radius:18px;background:white;box-shadow:0 8px 35px #13251d06}
+h1{margin:0 0 7px;line-height:1.2;font-size:27px;letter-spacing:-.049em;font-weight:600}
+p{margin:0 0 25px;color:#616b65}
+label{display:block;font-weight:570;margin-bottom:6px}
+input,button{width:100%;min-height:46px;border-radius:10px;font:inherit}
+input{border:1px solid #daddd8;padding:8px 12px;font-size:16px;letter-spacing:.08em}
+input:focus-visible,button:focus-visible{outline:3px solid #c9e4d9;outline-offset:1px;border-color:#39775e}
+button{display:flex;align-items:center;justify-content:center;gap:9px;background:#184f3e;color:white;cursor:pointer;border:none;margin-top:19px;font-weight:600}
+button svg{width:18px}
+button:hover{background:#103b30}
+button:disabled{opacity:.62;cursor:wait}
+#message{margin:8px 0 0;font-size:13px;color:#a73024}
+#message:empty{display:none}
